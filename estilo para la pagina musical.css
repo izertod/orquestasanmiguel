@@ -1,0 +1,114 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    line-height: 1.5;
+    background-color: bisque;
+}
+
+header {
+    background-color: brown;
+padding: 2rem;}
+
+.navbar{
+
+display: flex;  
+justify-content: space-between;
+align-items: center;  
+}
+
+.navbar .logo{
+
+    list-style: none;
+    display: flex;
+    gap: 1.5rem;
+
+}
+
+.navbar ul {
+list-style: none;
+display: flex;
+gap: 1.5rem; 
+
+}
+
+.navbar a{
+
+    color: rgb(255, 252, 242);
+    font-weight: 500;
+    text-decoration: none ;
+
+}
+
+.vision {
+ position: relative;
+background: url(https://www.innsbruck.info/blog/wp-content/uploads/2021/03/4_Dubsek_%C2%A9Susanne-Gurschler.jpg) no-repeat center/cover;
+text-align: center;
+line-height: 3;
+color: black;
+;
+padding: 20px;
+}
+
+.vision .vision-img
+{padding-top: 50;
+border-radius: 50;}
+
+.contenido{
+    padding: 10;
+    display: flex;
+
+}
+
+
+
+
+.tarjetita{
+ background-color: bisque;
+    padding: 4rem,2rem,4rem, 2rem;
+
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s;
+    line-height: 2;
+     text-align: center;
+     flex: 33%;
+}
+
+.tarjetita:hover{ transform: translateY(-10px);}
+
+.footer{
+    
+    background-color: brown;
+    color: beige;
+text-align: center;
+
+   
+}
+
+
+.contenido-cat{
+    padding: 10;
+    display:flex;
+    text-align: center;
+    padding: 10;
+   
+ 
+}
+
+.contenido-cat-cuadrin {transition: 0.5s; padding: 10px;}
+.contenido-cat-cuadrin:hover{ transform: translateY(-10px);} 
+
+
+
+.contenido-autores{
+padding: 10;
+display: flex;
+flex-wrap: wrap;
+justify-content: space-between;
+gap: 50px;
+text-align: center;}
+
